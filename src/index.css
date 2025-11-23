@@ -1,0 +1,79 @@
+.light {
+  background-color: #ffffff;
+  color: black;
+  min-height: 100vh;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.dark {
+  background-color: #212121;
+  color: white;
+  min-height: 100vh;
+}
+
+button {
+  padding: 10px 14px;
+  margin: 20px;
+  cursor: pointer;
+  border-radius: 16%;
+}
+
+
+.Recipt_img{
+    width: 100%;
+     border-radius: 10px;
+     height: 150px;
+     object-fit: cover;
+}
+
+.Recipt_title{
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.Recipt_button {
+    margin: 10px 0px;
+    padding: 8px;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.Favorite-card{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.Recipt-card {
+    width: 30%;
+}
+
+.main_reciprt{
+ border: 1px solid #ddd;
+    padding: 50px 40px;
+    border-radius: 10px;
+ 
+    background: blanchedalmond;
+       display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 5%;
+}
+
+.view_button{
+    margin-top: 10px;
+    padding: 8px;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #ddd;          
+}
+.buton_main{
+    display: flex;
+    
+}
