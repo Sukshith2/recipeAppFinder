@@ -26,7 +26,7 @@ export default function ReciptDetails(){
 
   return (
     <div style={{ padding: "20px" }}>
-        <h2>{meal.strMeal}</h2>
+        <h2 style={{marginBottom:"20px"}}>{meal.strMeal}</h2>
         <div style={{display:"flex", gap:"30px"}}>
         <div>
         <img src={meal.strMealThumb} alt="" />
